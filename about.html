@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | My Portfolio</title>
+
+    <!-- ONE CSS FILE FOR ALL PAGES -->
+    <link rel="stylesheet" href="about.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">My Portfolio</div>
+
+        <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="skill.html">Skills</a></li>
+            </ul>
+
+        <!-- HAMBURGER -->
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+</header>
+
+
+<section class="about-page">
+
+    <!-- IMAGE -->
+    <div class="about-image">
+        <img src="pics/21.jpeg" alt="My Photo">
+    </div>
+
+    <!-- TITLE -->
+    <h1 class="about-title">About Me</h1>
+
+    <!-- DETAILS -->
+    <p class="about-details">
+        Hi! I am Zhan Crix A. Dungca, a passionate, expressive, and enthusiastic person who enjoys discovering new experiences and making meaningful connections with others. One of the things I love most is music, especially singing. Music has always been a big part of my life because it allows me to express my emotions, share my thoughts, and connect with people in a special way. Whenever I sing, I feel confident, inspired, and truly alive.
+    <br><br>
+    I also enjoy performing in front of an audience because it gives me the opportunity to showcase my talent and overcome challenges such as nervousness and self-doubt. Being on stage makes me feel empowered, and it motivates me to continue improving my skills and building my self-confidence. I believe that performing is not only about entertaining people but also about expressing creativity and passion.
+    <br><br>
+    Aside from music, I love exploring new things and trying different activities that help me grow as a person. I enjoy learning new skills, meeting different kinds of people, and stepping outside of my comfort zone. These experiences help me become more open-minded, adaptable, and confident in facing life’s challenges. I am always eager to improve myself and discover opportunities that can help me reach my goals and dreams.
+    <br><br>
+    As a person, I value positivity, self-expression, and personal growth. I believe that every experience, whether good or difficult, teaches important lessons that shape who we are. With my passion, determination, and willingness to learn, I continue striving to become the best version of myself while inspiring others through my love for music and performance.
+    </p>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+
+        <a href="about.html" class="page-btn active">1</a>
+        <a href="about2.html" class="page-btn ">2</a>
+        <a href="about3.html" class="page-btn">3</a>
+
+    </div>
+
+</section>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+});
+</script>
+
+</body>
+</html>

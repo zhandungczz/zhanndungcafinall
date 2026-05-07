@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | My Portfolio</title>
+
+    <link rel="stylesheet" href="gallery.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+
+        <div class="logo">My Portfolio</div>
+
+      <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="skill.html">Skills</a></li>
+            </ul>
+
+        <!-- Hamburger -->
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+</header>
+
+<!-- GALLERY -->
+<section class="gallery-page">
+
+    <h1 class="gallery-title">My Gallery</h1>
+
+    <!-- DESCRIPTION -->
+    <p class="gallery-description">
+        This gallery shows different moments of my life that represent who I am. It includes my passion for singing, my school experiences, and my hobbies.
+    </p>
+
+    <div class="gallery-container">
+
+        <!-- IMAGE -->
+        <div class="gallery-item">
+            <img src="pics/2.jpeg" alt="Gallery Image 1">
+        </div>
+
+        <div class="gallery-item">
+            <img src="pics/3.jpeg" alt="Gallery Image 2">
+        </div>
+
+        <div class="gallery-item">
+            <img src="pics/4.jpeg" alt="Gallery Image 3">
+        </div>
+
+        <div class="gallery-item">
+            <img src="pics/5.jpeg" alt="Gallery Image 4">
+        </div>
+
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+
+        <a href="gallery.html" class="page-btn active">1</a>
+        <a href="gallery2.html" class="page-btn">2</a>
+        <a href="gallery3.html" class="page-btn">3</a>
+        <a href="gallery4.html" class="page-btn">4</a>
+
+    </div>
+
+</section>
+
+<!-- JAVASCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+});
+</script>
+
+</body>
+</html>

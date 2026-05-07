@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skills | My Portfolio</title>
+
+    <!-- ONE CSS FILE -->
+    <link rel="stylesheet" href="skill.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+<header>
+    <nav class="navbar">
+
+        <div class="logo">My Portfolio</div>
+                <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="skill.html">Skills</a></li>
+            </ul>
+        <!-- HAMBURGER -->
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+</header>
+
+<!-- =========================
+     SKILLS PAGE
+========================= -->
+<section class="skills-page">
+
+    <h1 class="skills-title">My Skills</h1>
+
+    <p class="skills-description">
+        I have basic knowledge of HTML and CSS, which I use to create simple
+        and organized web pages. I am also familiar with Microsoft Office
+        applications such as Word, PowerPoint, and Excel, which I use for
+        documents, presentations, and data organization.
+    </p>
+
+    <!-- TECHNICAL SKILLS -->
+    <div class="skills-container">
+
+        <!-- HTML -->
+        <div class="skill">
+            <div class="skill-info">
+                <span>HTML – Beginner</span>
+                <span>70%</span>
+            </div>
+
+            <div class="skill-bar">
+                <div class="skill-fill html"></div>
+            </div>
+        </div>
+
+        <!-- CSS -->
+        <div class="skill">
+            <div class="skill-info">
+                <span>CSS – Beginner</span>
+                <span>65%</span>
+            </div>
+
+            <div class="skill-bar">
+                <div class="skill-fill css"></div>
+            </div>
+        </div>
+
+        <!-- WORD -->
+        <div class="skill">
+            <div class="skill-info">
+                <span>Microsoft Word – Intermediate</span>
+                <span>85%</span>
+            </div>
+
+            <div class="skill-bar">
+                <div class="skill-fill word"></div>
+            </div>
+        </div>
+
+        <!-- POWERPOINT -->
+        <div class="skill">
+            <div class="skill-info">
+                <span>Microsoft PowerPoint – Intermediate</span>
+                <span>90%</span>
+            </div>
+
+            <div class="skill-bar">
+                <div class="skill-fill powerpoint"></div>
+            </div>
+        </div>
+
+        <!-- EXCEL -->
+        <div class="skill">
+            <div class="skill-info">
+                <span>Microsoft Excel – Intermediate</span>
+                <span>80%</span>
+            </div>
+
+            <div class="skill-bar">
+                <div class="skill-fill excel"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- OTHER SKILLS -->
+    <div class="other-skills">
+
+        <h2>Other Skills</h2>
+
+        <p>
+            Aside from technical skills, I also have personal skills that help
+            me in school and in different activities.
+        </p>
+
+        <p>
+            I have good communication skills, especially when expressing myself
+            through speaking and performing. I also have confidence in public
+            speaking because of my experience in singing in front of people.
+        </p>
+
+        <p>
+            I am a team player and can work well with others, especially in
+            group performances and school activities. I am also adaptable and
+            willing to learn new things, which helps me grow.
+        </p>
+
+    </div>
+
+  
+
+</section>
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+});
+</script>
+
+</body>
+</html>

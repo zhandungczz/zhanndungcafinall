@@ -1,0 +1,69 @@
+<!-- index.php -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">My Portfolio</div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="skill.html">Skills</a></li>
+            </ul>
+
+            <!-- Hamburger -->
+            <div class="hamburger" id="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+<section class="hero" id="home">
+    
+    <div class="hero-image">
+        <img src="pics/1.jpeg" alt="My Photo">
+    </div>
+
+    <div class="hero-content">
+        <h1>Hello, I'm <span>I’m Zhan Crix A. Dungca</span></h1>
+
+        <p>
+        a passionate and expressive individual who loves singing and capturing meaningful moments in life. I enjoy sharing pieces of who I am through my experiences, creativity, and the things that inspire me every day.
+
+Whether it’s through music or simple everyday memories, I believe in expressing myself freely and staying true to who I am.
+        </p>
+
+        <a href="learn.html" class="btn">Learn More</a>
+    </div>
+
+</section>
+
+   
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+});
+</script>
+
+</body>
+</html>

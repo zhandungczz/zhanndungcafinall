@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | My Portfolio</title>
+
+    <!-- ONE CSS FILE FOR ALL PAGES -->
+    <link rel="stylesheet" href="about.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">My Portfolio</div>
+
+        <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="skill.html">Skills</a></li>
+            </ul>
+
+        <!-- HAMBURGER -->
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+</header>
+
+
+<section class="about-page">
+
+    <!-- IMAGE -->
+    <div class="about-image">
+        <img src="pics/6.jpeg" alt="My Photo">
+    </div>
+
+    <!-- TITLE -->
+    <h1 class="about-title">About Me</h1>
+
+    <!-- DETAILS -->
+    <p class="about-details">
+       I am currently a 2nd year college student taking up BSOA (Bachelor of Science in Office Administration) at Clark College of Science and Technology**. As a student in this program, I am learning different skills and knowledge related to office management, communication, administrative support, records management, and professional workplace practices. This course helps students become organized, responsible, and efficient in handling various office tasks and responsibilities that are important in different organizations and companies. Through my studies, I continue to develop my communication skills, leadership abilities, problem-solving skills, and professionalism, which I know will help me in my future career.
+<br><br>
+Being a BSOA student also teaches me the importance of discipline, time management, teamwork, and dedication. Every subject and activity gives me new experiences and opportunities to grow both academically and personally. I believe that the knowledge and training I receive from this course will prepare me to become a competent and successful professional in the future. Despite the challenges and pressures of college life, I remain motivated and determined to do my best and achieve my goals.
+<br><br>
+Aside from focusing on my studies, I am also an active member of the **Performing Arts group** in our school. Joining this organization has become one of the most meaningful parts of my college journey because it allows me to express my passion and love for music, especially singing. Being part of the Performing Arts group has helped me improve my vocal skills, stage presence, and confidence in performing in front of many people. It also gave me the chance to meet talented individuals who share the same passion for music and performance.
+<br><br>
+Through our practices, performances, and school events, I learned the importance of teamwork, cooperation, commitment, and hard work. Performing on stage not only entertains people but also inspires me to become more confident and expressive. At first, I used to feel nervous and shy whenever I performed, but because of the support and encouragement of my fellow members and mentors, I slowly gained confidence in myself and my abilities. Every performance became an opportunity for me to grow, overcome my fears, and become more comfortable in expressing myself.
+<br><br>
+Being involved in both academics and extracurricular activities has helped me become a more balanced, responsible, and motivated person. I continue to strive for self-improvement in everything I do, whether in my studies or in my passion for music and performing arts. I believe that these experiences will help shape me into a better individual who is ready to face future challenges and opportunities with confidence and determination.
+
+    </p>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+
+        <a href="about.html" class="page-btn">1</a>
+        <a href="about2.html" class="page-btn active">2</a>
+        <a href="about3.html" class="page-btn">3</a>
+
+    </div>
+
+</section>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home | My Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="learn.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- =========================
+     NAVBAR
+========================= -->
+<header>
+    <nav class="navbar">
+
+        <div class="logo">My Portfolio</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active-link">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+
+        <!-- HAMBURGER -->
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+</header>
+
+<!-- =========================
+     HOME PAGE
+========================= -->
+<section class="home-page">
+
+    <h1 class="home-title">Welcome to My Portfolio</h1>
+
+    <p class="home-description">
+        Explore my personal portfolio website where you can learn more
+        about me, my skills, and view my gallery collection.
+    </p>
+
+    <!-- CONTAINERS -->
+    <div class="home-container">
+
+        <!-- ABOUT -->
+        <div class="card">
+            <div class="card-emoji">👤</div>
+
+            <h2>About Me</h2>
+
+            <p>
+                Learn more about who I am, my interests,
+                background, and personal journey.
+            </p>
+
+            <a href="about.html" class="card-btn">
+                View About Me
+            </a>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="card">
+            <div class="card-emoji">💻</div>
+
+            <h2>Skills</h2>
+
+            <p>
+                Discover my technical and personal skills
+                including HTML, CSS, and communication skills.
+            </p>
+
+            <a href="skills.html" class="card-btn">
+                View Skills
+            </a>
+        </div>
+
+        <!-- GALLERY -->
+        <div class="card">
+            <div class="card-emoji">🖼️</div>
+
+            <h2>Gallery</h2>
+
+            <p>
+                Browse through my gallery collection
+                featuring photos and memorable moments.
+            </p>
+
+            <a href="gallery.html" class="card-btn">
+                View Gallery
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+});
+</script>
+
+</body>
+</html>

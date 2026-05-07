@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | My Portfolio</title>
+
+    <!-- ONE CSS FILE FOR ALL PAGES -->
+    <link rel="stylesheet" href="about.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">My Portfolio</div>
+
+        <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="skill.html">Skills</a></li>
+            </ul>
+
+        <!-- HAMBURGER -->
+        <div class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+</header>
+
+
+<section class="about-page">
+
+    <!-- IMAGE -->
+    <div class="about-image">
+        <img src="pics/23.jpeg" alt="My Photo">
+    </div>
+
+    <!-- TITLE -->
+    <h1 class="about-title">About Me</h1>
+
+    <!-- DETAILS -->
+    <p class="about-details">
+        In the future, I want to continue improving my skills, developing my talents, and becoming more confident in performing in front of different audiences. I believe that growth comes from continuous learning, practice, and experience, which is why I always try to challenge myself and step outside of my comfort zone. I want to become better not only in singing and performing but also in communicating with people and expressing myself creatively. My passion for music and performing arts inspires me to work hard and keep pursuing the things that make me happy and fulfilled.
+       <br><br>
+        I am very interested in opportunities related to music, performing arts, and office-related careers because I want to combine my passion and skills in ways that can help me succeed in the future. I hope to become part of activities, organizations, or careers where I can use my talents, creativity, and knowledge to inspire others and make a positive impact. At the same time, I also want to apply the skills and lessons I learned from my BSOA course, such as leadership, organization, communication, and professionalism, in a real working environment.
+        <br><br>
+        Aside from my current interests, I also want to explore different paths and opportunities that will help me discover my full potential as a person. I believe that trying new things and gaining new experiences can help me learn more about myself, improve my abilities, and prepare me for future challenges. I am open to learning new skills, meeting different people, and experiencing situations that will help me grow personally and professionally.
+        <br><br>
+        I believe that every experience in life, whether good or challenging, plays an important role in shaping who I am today and who I will become in the future. Every success, failure, lesson, and opportunity teaches me something valuable that helps me become stronger, wiser, and more determined. Because of this, I want to continue learning, growing, and improving myself in every possible way.
+        <br><br>
+        Most importantly, I want to keep expressing myself through the things I love, especially music and performing. Singing and performing allow me to share my emotions, connect with people, and show my true self. These passions give me confidence, happiness, and motivation to continue pursuing my dreams. With dedication, perseverance, and a positive mindset, I hope to achieve my goals, inspire others, and become the best version of myself in the future.
+
+            <!-- PAGINATION -->
+    <div class="pagination">
+
+        <a href="about.html" class="page-btn">1</a>
+        <a href="about2.html" class="page-btn ">2</a>
+        <a href="about3.html" class="page-btn active">3</a>
+
+    </div>
+
+</section>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+
+    hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,435 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   GLOBAL
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#fffaf0;
+    color:#333;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:#bcd4e6;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+    font-size:1.5rem;
+    font-weight:700;
+    color:#fff;
+}
+
+/* NAV LINKS */
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links li a:hover,
+.active-link{
+    color:#f7e7ce;
+}
+
+/* =========================
+   HAMBURGER
+========================= */
+.hamburger{
+    display:none;
+    font-size:1.5rem;
+    color:white;
+    cursor:pointer;
+}
+
+/* =========================
+   HOME PAGE
+========================= */
+.home-page{
+    min-height:100vh;
+    padding:140px 8% 80px;
+    text-align:center;
+}
+
+.home-title{
+    font-size:3rem;
+    color:#6b9ac4;
+    margin-bottom:20px;
+}
+
+.home-description{
+    max-width:750px;
+    margin:0 auto 60px;
+    font-size:1.05rem;
+    line-height:1.8;
+    color:#555;
+}
+
+/* CONTAINER */
+.home-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+    gap:30px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    padding:40px 30px;
+
+    border-radius:25px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* EMOJI */
+.card-emoji{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+/* CARD TITLE */
+.card h2{
+    color:#6b9ac4;
+    margin-bottom:15px;
+    font-size:1.8rem;
+}
+
+/* CARD TEXT */
+.card p{
+    color:#555;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+/* BUTTON */
+.card-btn{
+    display:inline-block;
+
+    padding:12px 28px;
+
+    background:#6b9ac4;
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.card-btn:hover{
+    background:#4f7ea8;
+}
+
+/* =========================
+   SKILLS PAGE
+========================= */
+.skills-page{
+    min-height:100vh;
+    padding:140px 8% 80px;
+}
+
+.skills-title{
+    text-align:center;
+    font-size:3rem;
+    color:#6b9ac4;
+    margin-bottom:20px;
+}
+
+.skills-description{
+    max-width:900px;
+    margin:0 auto 50px;
+    text-align:center;
+    font-size:1.05rem;
+    line-height:1.9;
+    color:#555;
+}
+
+/* SKILLS CONTAINER */
+.skills-container{
+    max-width:800px;
+    margin:auto;
+}
+
+/* SKILL */
+.skill{
+    margin-bottom:30px;
+}
+
+.skill-info{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:10px;
+
+    font-weight:600;
+    color:#444;
+}
+
+/* BAR */
+.skill-bar{
+    width:100%;
+    height:18px;
+
+    background:#dbe8f2;
+
+    border-radius:50px;
+
+    overflow:hidden;
+}
+
+/* FILL */
+.skill-fill{
+    height:100%;
+    border-radius:50px;
+}
+
+/* SKILL COLORS */
+.html{ width:70%; background:#ff7b54; }
+.css{ width:65%; background:#4d96ff; }
+.word{ width:85%; background:#2b579a; }
+.powerpoint{ width:90%; background:#d24726; }
+.excel{ width:80%; background:#217346; }
+
+/* OTHER SKILLS */
+.other-skills{
+    max-width:900px;
+    margin:70px auto 0;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.other-skills h2{
+    text-align:center;
+    color:#6b9ac4;
+    font-size:2rem;
+    margin-bottom:25px;
+}
+
+.other-skills p{
+    font-size:1rem;
+    line-height:1.9;
+    color:#555;
+    margin-bottom:20px;
+}
+
+/* =========================
+   GALLERY PAGE
+========================= */
+.gallery-page{
+    padding:140px 8% 80px;
+    min-height:100vh;
+}
+
+.gallery-title{
+    text-align:center;
+    font-size:3rem;
+    color:#6b9ac4;
+    margin-bottom:20px;
+}
+
+.gallery-description{
+    max-width:700px;
+    margin:0 auto 50px;
+    text-align:center;
+    font-size:1rem;
+    line-height:1.8;
+    color:#555;
+}
+
+/* GALLERY GRID */
+.gallery-container{
+    columns:4 250px;
+    column-gap:18px;
+}
+
+.gallery-item{
+    margin-bottom:18px;
+    break-inside:avoid;
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:white;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+
+    transition:0.3s ease;
+}
+
+.gallery-item:hover{
+    transform:translateY(-5px);
+}
+
+.gallery-item img{
+    width:100%;
+    display:block;
+
+    border-radius:20px;
+
+    transition:0.3s ease;
+}
+
+.gallery-item img:hover{
+    transform:scale(1.03);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media(max-width:768px){
+
+    /* HAMBURGER */
+    .hamburger{
+        display:block;
+        z-index:1001;
+    }
+
+    /* MOBILE NAV */
+    .nav-links{
+        position:fixed;
+        top:80px;
+        left:50%;
+        transform:translateX(-50%);
+
+        width:220px;
+
+        background:white;
+        border-radius:20px;
+
+        padding:25px 0;
+
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:20px;
+
+        box-shadow:0 8px 25px rgba(0,0,0,0.15);
+
+        opacity:0;
+        visibility:hidden;
+
+        transition:0.3s ease;
+    }
+
+    .nav-links.active{
+        opacity:1;
+        visibility:visible;
+    }
+
+    .nav-links li a{
+        color:#6b9ac4;
+        font-size:1rem;
+        font-weight:600;
+    }
+
+    .nav-links li a:hover{
+        color:#4f7ea8;
+    }
+
+    /* HOME */
+    .home-title{
+        font-size:2.2rem;
+    }
+
+    .home-description{
+        font-size:1rem;
+        padding:0 10px;
+    }
+
+    .card{
+        padding:30px 20px;
+    }
+
+    .card h2{
+        font-size:1.5rem;
+    }
+
+    .card-emoji{
+        font-size:3.5rem;
+    }
+
+    /* SKILLS */
+    .skills-title{
+        font-size:2.2rem;
+    }
+
+    .skills-description{
+        font-size:1rem;
+        padding:0 10px;
+    }
+
+    .skill-info{
+        font-size:0.95rem;
+    }
+
+    .other-skills{
+        padding:25px;
+    }
+
+    .other-skills h2{
+        font-size:1.7rem;
+    }
+
+    /* GALLERY */
+    .gallery-title{
+        font-size:2.2rem;
+    }
+
+    .gallery-description{
+        font-size:0.95rem;
+        padding:0 10px;
+    }
+
+    .gallery-container{
+        columns:2 150px;
+    }
+}
